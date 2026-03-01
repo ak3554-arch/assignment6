@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mouseover Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<p>Hover your mouse over the box to show the heading.</p>
+
+<input type="text" id="myInput" placeholder="Hover over me!">
+
+<h1 id="myHeading">Hello! You hovered over the input!</h1>
+
+<script>
+var inputBox = document.getElementById('myInput');
+var heading = document.getElementById('myHeading');
+
+inputBox.onmouseover = function() {
+    heading.style.display = 'block';
+};
+
+inputBox.onmouseout = function() {
+    heading.style.display = 'none';
+};
+</script>
+
+</body>
+</html>
